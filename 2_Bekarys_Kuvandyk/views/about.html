@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - About</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="/">Study<span>Flow</span></a>
+        <nav class="nav">
+            <a href="/">Home</a>
+            <a href="/about" class="active">About</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>About us</h1>
+            <p class="lead">Who we are and why we are building StudyFlow.</p>
+        </section>
+
+        <section class="card">
+            <h2>The team</h2>
+            <p>
+                We are three students of group IT-2511 at Astana IT University.
+                We are learning back-end development in the Web Technologies 2 course, and
+                StudyFlow is our final project for this course.
+            </p>
+            <ul class="team">
+                <li><strong>Byerdikhajy Yesyentai</strong> - set up the Express app, the PostgreSQL database, the middleware, the routes and the 404 handlers.</li>
+                <li><strong>Bekarys Kuvandyk</strong> - made the HTML pages, the shared CSS, and the API for courses, project info and public holidays.</li>
+                <li><strong>Estai Beisenbay</strong> - wrote the contact form handling, the search and item pages, and the assignments API with validation.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>The project</h2>
+            <p>
+                We chose a study planner because we need one ourselves: every week we have deadlines
+                in several courses. In the first stage the server was written with the built-in Node.js
+                modules http, fs and path. Then it was rewritten with Express.js and split into routes, controllers
+                and middleware. Now courses and assignments are stored in a PostgreSQL database and are
+                available through a JSON API. Later we will add user registration and login.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 StudyFlow - Web Technologies 2, Astana IT University</p>
+    </footer>
+</body>
+</html>

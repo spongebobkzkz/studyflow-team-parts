@@ -1,0 +1,28 @@
+{
+  "name": "studyflow",
+  "version": "3.0.0",
+  "description": "StudyFlow - a study planner for AITU students. Assignment 3: JSON API and PostgreSQL database.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "study-planner",
+    "postgresql",
+    "rest-api"
+  ],
+  "author": "Byerdikhajy Yesyentai, Bekarys Kuvandyk, Estai Beisenbay (IT-2511)",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}

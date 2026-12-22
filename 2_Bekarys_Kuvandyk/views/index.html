@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - Home</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="/">Study<span>Flow</span></a>
+        <nav class="nav">
+            <a href="/" class="active">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>StudyFlow</h1>
+            <p class="lead">A study planner for AITU students: keep courses, deadlines and study sessions in one place.</p>
+        </section>
+
+        <section class="card">
+            <h2>Project description</h2>
+            <p>
+                Students often lose track of assignment deadlines that are spread across LMS, chats and notes.
+                StudyFlow is a web application where a student adds their courses, enters deadlines for
+                assignments and quizzes, and plans study sessions for each week. This is the third stage of
+                our final project: courses and assignments are now stored in a PostgreSQL database and
+                available through a JSON API.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Search</h2>
+            <form class="search-form" action="/search" method="GET">
+                <input type="text" name="q" placeholder="For example: express">
+                <button type="submit">Search</button>
+            </form>
+            <p>Open an item by its ID: <a href="/item/1">/item/1</a>, <a href="/item/2">/item/2</a>, <a href="/item/42">/item/42</a></p>
+        </section>
+
+        <section class="card">
+            <h2>API</h2>
+            <ul class="features">
+                <li><a href="/api/assignments">/api/assignments</a> - all assignments with course names</li>
+                <li><a href="/api/courses">/api/courses</a> - all courses</li>
+                <li><a href="/api/info">/api/info</a> - project information</li>
+                <li><a href="/api/external">/api/external</a> - next public holidays in Kazakhstan</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Team</h2>
+            <ul class="team">
+                <li><strong>Byerdikhajy Yesyentai</strong> - IT-2511 - app setup, database, middleware and routes</li>
+                <li><strong>Bekarys Kuvandyk</strong> - IT-2511 - pages, styles, courses, project info and external API</li>
+                <li><strong>Estai Beisenbay</strong> - IT-2511 - contact form, search, assignments CRUD and validation</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Planned features</h2>
+            <ul class="features">
+                <li>Add, edit and delete courses</li>
+                <li>Deadline list sorted by date, with "due soon" highlighting</li>
+                <li>Weekly study-session planner</li>
+                <li>Progress tracking: done / in progress / not started</li>
+                <li>User registration and login</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 StudyFlow - Web Technologies 2, Astana IT University</p>
+    </footer>
+</body>
+</html>
